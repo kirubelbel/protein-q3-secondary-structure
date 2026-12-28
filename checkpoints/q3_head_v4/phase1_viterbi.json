@@ -1,0 +1,177 @@
+{
+  "phase": "v4_phase1_viterbi_decoder",
+  "num_models": 3,
+  "tuned_params_on_val": {
+    "temp": 1.0,
+    "trans_scale": 0.0,
+    "e_bias": 0.1
+  },
+  "val_baseline": {
+    "acc": 0.8586,
+    "macro_f1": 0.8442,
+    "per_class": {
+      "H": {
+        "precision": 0.8863,
+        "recall": 0.8612,
+        "f1": 0.8736
+      },
+      "E": {
+        "precision": 0.8224,
+        "recall": 0.7755,
+        "f1": 0.7983
+      },
+      "C": {
+        "precision": 0.8446,
+        "recall": 0.8774,
+        "f1": 0.8607
+      }
+    },
+    "cm": [
+      [
+        15511,
+        175,
+        2324
+      ],
+      [
+        138,
+        4107,
+        1051
+      ],
+      [
+        1851,
+        712,
+        18344
+      ]
+    ],
+    "e_to_c": 1051,
+    "c_to_e": 712,
+    "mean_true_e_run_len": 3.81,
+    "mean_pred_e_run_len": 4.483
+  },
+  "val_viterbi": {
+    "acc": 0.8587,
+    "macro_f1": 0.8448,
+    "per_class": {
+      "H": {
+        "precision": 0.8866,
+        "recall": 0.8611,
+        "f1": 0.8737
+      },
+      "E": {
+        "precision": 0.8127,
+        "recall": 0.7883,
+        "f1": 0.8003
+      },
+      "C": {
+        "precision": 0.847,
+        "recall": 0.8744,
+        "f1": 0.8605
+      }
+    },
+    "cm": [
+      [
+        15509,
+        186,
+        2315
+      ],
+      [
+        133,
+        4175,
+        988
+      ],
+      [
+        1850,
+        776,
+        18281
+      ]
+    ],
+    "e_to_c": 988,
+    "c_to_e": 776,
+    "mean_true_e_run_len": 3.81,
+    "mean_pred_e_run_len": 4.558
+  },
+  "test_baseline": {
+    "acc": 0.8698,
+    "macro_f1": 0.857,
+    "per_class": {
+      "H": {
+        "precision": 0.9012,
+        "recall": 0.8583,
+        "f1": 0.8792
+      },
+      "E": {
+        "precision": 0.8281,
+        "recall": 0.8032,
+        "f1": 0.8155
+      },
+      "C": {
+        "precision": 0.857,
+        "recall": 0.8967,
+        "f1": 0.8764
+      }
+    },
+    "cm": [
+      [
+        14998,
+        229,
+        2248
+      ],
+      [
+        128,
+        4644,
+        1010
+      ],
+      [
+        1516,
+        735,
+        19531
+      ]
+    ],
+    "e_to_c": 1010,
+    "c_to_e": 735,
+    "mean_true_e_run_len": 3.847,
+    "mean_pred_e_run_len": 4.765
+  },
+  "test_viterbi": {
+    "acc": 0.8695,
+    "macro_f1": 0.8568,
+    "per_class": {
+      "H": {
+        "precision": 0.9016,
+        "recall": 0.8579,
+        "f1": 0.8792
+      },
+      "E": {
+        "precision": 0.8178,
+        "recall": 0.812,
+        "f1": 0.8149
+      },
+      "C": {
+        "precision": 0.8592,
+        "recall": 0.8942,
+        "f1": 0.8763
+      }
+    },
+    "cm": [
+      [
+        14991,
+        251,
+        2233
+      ],
+      [
+        127,
+        4695,
+        960
+      ],
+      [
+        1510,
+        795,
+        19477
+      ]
+    ],
+    "e_to_c": 960,
+    "c_to_e": 795,
+    "mean_true_e_run_len": 3.847,
+    "mean_pred_e_run_len": 4.832
+  }
+}

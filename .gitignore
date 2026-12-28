@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pt
+cache/
+checkpoints/
+!checkpoints/q3_head_v4/
+checkpoints/q3_head_v4/*.pt
+results/
+.venv/
+venv/
